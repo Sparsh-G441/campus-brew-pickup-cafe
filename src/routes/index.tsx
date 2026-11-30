@@ -92,7 +92,7 @@ function Index() {
             <span className="block animate-rise [animation-delay:120ms]">lecture hall</span>
             <span className="block animate-rise [animation-delay:240ms]"><em className="text-primary">&amp;</em> lights out.</span>
           </h1>
-          <p className="mt-8 max-w-lg text-lg text-muted-foreground">Third Space is the late-night study cafe for people with deadlines. Honest coffee from ₹60, fast Wi-Fi, a plug at every seat, and nobody asking you to leave until 3 AM.</p>
+          <p className="mt-8 max-w-lg text-lg text-muted-foreground">Third Space is the late-night study cafe for people with deadlines. Honest coffee from ₹60, fast Wi-Fi, a plug at every seat, and nobody asking you to leave until 1 AM.</p>
           <div className="mt-10 flex flex-wrap gap-3">
             <Button size="lg" className="h-14 rounded-full px-8 text-base" onClick={() => document.getElementById("menu")?.scrollIntoView()}>Order for pickup <ArrowRight /></Button>
             <Button size="lg" variant="outline" className="h-14 rounded-full px-8 text-base" onClick={() => document.getElementById("story")?.scrollIntoView()}>Why Third Space</Button>
@@ -118,7 +118,7 @@ function Index() {
 
       <div className="overflow-hidden bg-ink py-5 text-ink-foreground" aria-hidden="true">
         <div className="flex w-max animate-marquee gap-10 font-display text-3xl italic">
-          {Array.from({ length: 2 }).flatMap((_, k) => ["Fast Wi-Fi", "✦", "Plugs everywhere", "✦", "Open till 3 AM", "✦", "15% student discount", "✦", "Filter coffee ₹60", "✦"].map((t, i) => <span key={`${k}-${i}`} className={t === "✦" ? "text-primary" : ""}>{t}</span>))}
+          {Array.from({ length: 2 }).flatMap((_, k) => ["Fast Wi-Fi", "✦", "Plugs everywhere", "✦", "Open till 1 AM", "✦", "15% student discount", "✦", "Filter coffee ₹60", "✦"].map((t, i) => <span key={`${k}-${i}`} className={t === "✦" ? "text-primary" : ""}>{t}</span>))}
         </div>
       </div>
 
@@ -150,7 +150,7 @@ function Index() {
             <p className="font-mono text-xs tracking-[0.3em] text-primary uppercase">Our story</p>
             <h2 className="mt-3 font-display text-5xl">Built by students who ran out of places to study.</h2>
             <p className="mt-6 text-lg opacity-80">The library closed at 10. The hostel was loud. The 24-hour places charged ₹300 for a coffee. So in 2022 we opened the cafe we wanted: warm lamps, long tables, a socket under every seat and coffee priced for a student budget.</p>
-            <p className="mt-4 text-lg opacity-80">We roast with small farms in Chikmagalur, bake every evening and keep the lights on until 3 AM, because the best ideas show up late.</p>
+            <p className="mt-4 text-lg opacity-80">We roast with small farms in Chikmagalur, bake every evening and keep the lights on until 1 AM, because the best ideas show up late.</p>
           </div>
         </div>
       </section>
