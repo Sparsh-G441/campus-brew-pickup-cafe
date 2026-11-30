@@ -52,7 +52,7 @@ function OpenBadge({ open }: { open: boolean | null }) {
   return (
     <span className="inline-flex items-center gap-2 rounded-full border bg-card px-4 py-2 font-mono text-xs tracking-[0.2em] uppercase">
       <span className={`size-2 rounded-full ${open === false ? "bg-destructive" : "bg-success"}`} />
-      {open === false ? "Closed · opens 8:00 AM" : "Open now · until 3:00 AM"}
+      {open === false ? "Closed · opens 12:00 PM" : "OPEN NOW · UNTIL 1:00 AM"}
     </span>
   );
 }
@@ -172,8 +172,8 @@ function Index() {
             <h2 className="mt-3 font-display text-5xl">Come by, stay late.</h2>
             <div className="mt-6"><OpenBadge open={open} /></div>
             <ul className="mt-8 space-y-4 text-lg">
-              <li className="flex gap-3"><Clock className="mt-1 size-5 shrink-0 text-primary" /> Every day, 8:00 AM – 3:00 AM</li>
-              <li className="flex gap-3"><MapPin className="mt-1 size-5 shrink-0 text-primary" /> 12 College Road, opposite University Campus Gate 2, Your City</li>
+              <li className="flex gap-3"><Clock className="mt-1 size-5 shrink-0 text-primary" /> Every day, 12:00 PM – 1:00 AM</li>
+              <li className="flex gap-3"><MapPin className="mt-1 size-5 shrink-0 text-primary" /> 12, Near UPES Bidholi Campus, Dehradun, Uttarakhand,&nbsp; 248007</li>
             </ul>
             <Button asChild size="lg" className="mt-8 rounded-full"><a href="https://www.google.com/maps/search/?api=1&query=12+College+Road" target="_blank" rel="noreferrer">Get directions <ArrowRight /></a></Button>
           </div>
@@ -187,7 +187,7 @@ function Index() {
           <div className="mt-12 flex flex-wrap items-center justify-between gap-6 border-t border-primary-foreground/30 pt-8">
             <span className="font-display text-2xl">Third Space.</span>
             <div className="flex flex-wrap gap-6">
-              <a href="tel:+919876543210" className="flex items-center gap-2"><Phone className="size-4" /> +91 98765 43210</a>
+              <a href="tel:+919990101010" className="flex items-center gap-2"><Phone className="size-4" /> +91 99901 01010</a>
               <a href="mailto:hello@thirdspace.cafe" className="flex items-center gap-2"><Mail className="size-4" /> hello@thirdspace.cafe</a>
               <a href="https://instagram.com/thirdspace.cafe" target="_blank" rel="noreferrer" className="flex items-center gap-2"><Instagram className="size-4" /> @thirdspace.cafe</a>
             </div>
