@@ -12,10 +12,10 @@ import barista from "@/assets/barista.jpg";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Third Space — Late-night study cafe, open till 3 AM" },
+      { title: "Third Space — Late-night study cafe, open till 1 AM" },
       { name: "description", content: "Honest coffee from ₹60, fast Wi-Fi and a plug at every seat. Order ahead for pickup." },
       { property: "og:title", content: "Third Space — Late-night study cafe" },
-      { property: "og:description", content: "Honest coffee from ₹60, open till 3 AM. Order ahead for pickup." },
+      { property: "og:description", content: "Honest coffee from ₹60, open till 1 AM. Order ahead for pickup." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
@@ -104,7 +104,7 @@ function Index() {
               <defs><path id="c" d="M50,50 m-38,0 a38,38 0 1,1 76,0 a38,38 0 1,1 -76,0" /></defs>
               <text className="fill-current font-mono text-[10px] tracking-[3px]"><textPath href="#c">STUDY · SIP · REPEAT · OPEN LATE ·</textPath></text>
             </svg>
-            <span className="font-display text-3xl italic">3am</span>
+            <span className="font-display text-3xl italic">1am</span>
           </div>
           <div className="relative overflow-hidden rounded-t-full rounded-b-2xl shadow-2xl">
             <img src={latte} alt="Milk being poured into a flat white" width={896} height={1152} fetchPriority="high" className="aspect-[4/5] w-full object-cover" />
