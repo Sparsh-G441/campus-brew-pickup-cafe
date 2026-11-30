@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Menu prices live only in src/lib/menu.ts; orders are priced server-side in orders.server.ts so the browser cannot change totals.
+- Orders table has RLS on with no public policies; only the server function writes via the admin client.
